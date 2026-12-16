@@ -1,18 +1,21 @@
 <!DOCTYPE html>
 <html lang="id" class="scroll-smooth">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TRISNO LIVING — Jasa Desain Interior & Custom Furniture</title>
-    
+
     <!-- Google Fonts: Plus Jakarta Sans & Playfair Display -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
-    
+
     <!-- Font Awesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
@@ -45,19 +48,22 @@
         ::-webkit-scrollbar {
             width: 8px;
         }
+
         ::-webkit-scrollbar-track {
             background: #FAF9F6;
         }
+
         ::-webkit-scrollbar-thumb {
             background: #B67B38;
             border-radius: 4px;
         }
-        
+
         /* Custom Range Slider */
         input[type=range] {
             -webkit-appearance: none;
             background: transparent;
         }
+
         input[type=range]::-webkit-slider-runnable-track {
             width: 100%;
             height: 8px;
@@ -65,18 +71,20 @@
             background: #E5E0D8;
             border-radius: 999px;
         }
+
         input[type=range]::-webkit-slider-thumb {
             height: 24px;
             width: 24px;
             border-radius: 50%;
             background: #B67B38;
             border: 3px solid #FFFFFF;
-            box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
             cursor: pointer;
             -webkit-appearance: none;
             margin-top: -8px;
             transition: transform 0.15s ease;
         }
+
         input[type=range]::-webkit-slider-thumb:hover {
             transform: scale(1.12);
         }
@@ -84,41 +92,48 @@
         .portfolio-card {
             transition: all 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
         }
+
         .portfolio-card:hover {
             transform: translateY(-6px);
         }
     </style>
 </head>
+
 <body class="bg-brand-offwhite text-brand-charcoal font-sans antialiased selection:bg-brand-gold selection:text-white">
 
     <!-- ==================== 1. STICKY NAVBAR ==================== -->
-    <header id="navbar" class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-stone-200/80 transition-all duration-300">
+    <header id="navbar"
+        class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-stone-200/80 transition-all duration-300">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-30">
-                
+
                 <!-- Brand Logo (Custom SVG matched with Trisno Living Logo) -->
                 <a href="#beranda" class="flex items-center gap-7.5 group focus:outline-none">
                     <!-- Custom Geometric Roof & L SVG -->
-                    <svg class="w-20 h-20 flex-shrink-0 transition-transform duration-300 group-hover:scale-105" viewBox="0 0 120 135" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <svg class="w-20 h-20 flex-shrink-0 transition-transform duration-300 group-hover:scale-105"
+                        viewBox="0 0 120 135" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <!-- Left Roof Slant (Charcoal) -->
-                        <path d="M10 52L64 20V33L10 65V52Z" fill="#1A1A1A"/>
+                        <path d="M10 52L64 20V33L10 65V52Z" fill="#1A1A1A" />
                         <!-- Right Roof Slant (Charcoal) -->
-                        <path d="M68 38L108 61V74L68 51V38Z" fill="#1A1A1A"/>
+                        <path d="M68 38L108 61V74L68 51V38Z" fill="#1A1A1A" />
                         <!-- Leftmost Pillar (Charcoal) -->
-                        <path d="M18 67L27 61.5V102H18V67Z" fill="#1A1A1A"/>
+                        <path d="M18 67L27 61.5V102H18V67Z" fill="#1A1A1A" />
                         <!-- Second Pillar (Charcoal) -->
-                        <path d="M34 57.5L43 52V102H34V57.5Z" fill="#1A1A1A"/>
+                        <path d="M34 57.5L43 52V102H34V57.5Z" fill="#1A1A1A" />
                         <!-- Outer Black L-Frame (Charcoal) -->
-                        <path d="M51 47.5L60 42V93H100V102H51V47.5Z" fill="#1A1A1A"/>
+                        <path d="M51 47.5L60 42V93H100V102H51V47.5Z" fill="#1A1A1A" />
                         <!-- Inner Gold L-Accent (Warm Bronze Gold) -->
-                        <path d="M64 39.5L70 36V79H100V87H64V39.5Z" fill="#B67B38"/>
+                        <path d="M64 39.5L70 36V79H100V87H64V39.5Z" fill="#B67B38" />
                         <!-- Rightmost Pillar (Charcoal) -->
-                        <path d="M91 58L100 63.5V73H91V58Z" fill="#1A1A1A"/>
+                        <path d="M91 58L100 63.5V73H91V58Z" fill="#1A1A1A" />
                     </svg>
                     <div class="flex flex-col">
-                        <span class="text-xl sm:text-2xl font-bold tracking-[0.12em] text-brand-charcoal leading-none">TRISNO LIVING</span>
+                        <span
+                            class="text-xl sm:text-2xl font-bold tracking-[0.12em] text-brand-charcoal leading-none">TRISNO
+                            LIVING</span>
                         <!-- <span class="text-xl sm:text-2xl font-bold tracking-[0.12em] text-brand-charcoal leading-tight">LIVING</span> -->
-                        <span class="text-[10px] tracking-wider text-stone-500 font-medium hidden sm:block">Wujudkan Ruang Impian Anda</span>
+                        <span class="text-[10px] tracking-wider text-stone-500 font-medium hidden sm:block">Wujudkan
+                            Ruang Impian Anda</span>
                     </div>
                 </a>
 
@@ -134,13 +149,15 @@
 
                 <!-- CTA Button & Mobile Menu Trigger -->
                 <div class="flex items-center gap-3">
-                    <a href="#kontak" class="hidden sm:inline-flex items-center gap-2 bg-brand-charcoal hover:bg-brand-gold text-white text-sm font-semibold px-5 py-2.5 rounded-xl transition-all duration-300 shadow-sm">
+                    <a href="#kontak"
+                        class="hidden sm:inline-flex items-center gap-2 bg-brand-charcoal hover:bg-brand-gold text-white text-sm font-semibold px-5 py-2.5 rounded-xl transition-all duration-300 shadow-sm">
                         <i class="fa-brands fa-whatsapp text-base"></i>
                         <span>Konsultasi Gratis</span>
                     </a>
-                    
+
                     <!-- Mobile Hamburger Button -->
-                    <button id="mobile-menu-btn" aria-label="Buka Menu" class="lg:hidden p-2.5 rounded-xl text-brand-charcoal hover:bg-stone-100 focus:outline-none">
+                    <button id="mobile-menu-btn" aria-label="Buka Menu"
+                        class="lg:hidden p-2.5 rounded-xl text-brand-charcoal hover:bg-stone-100 focus:outline-none">
                         <i class="fa-solid fa-bars text-xl"></i>
                     </button>
                 </div>
@@ -148,15 +165,28 @@
         </div>
 
         <!-- Mobile Dropdown Navigation -->
-        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-stone-200 px-4 pt-3 pb-6 space-y-2 shadow-lg">
-            <a href="#beranda" class="mobile-link block px-4 py-2.5 rounded-lg text-base font-medium text-brand-charcoal hover:bg-brand-goldLight hover:text-brand-gold">Beranda</a>
-            <a href="#layanan" class="mobile-link block px-4 py-2.5 rounded-lg text-base font-medium text-brand-charcoal hover:bg-brand-goldLight hover:text-brand-gold">Layanan & Produk</a>
-            <a href="#portofolio" class="mobile-link block px-4 py-2.5 rounded-lg text-base font-medium text-brand-charcoal hover:bg-brand-goldLight hover:text-brand-gold">Portofolio Proyek</a>
-            <a href="#alur-kerja" class="mobile-link block px-4 py-2.5 rounded-lg text-base font-medium text-brand-charcoal hover:bg-brand-goldLight hover:text-brand-gold">Alur Kerja</a>
-            <a href="#kalkulator" class="mobile-link block px-4 py-2.5 rounded-lg text-base font-medium text-brand-charcoal hover:bg-brand-goldLight hover:text-brand-gold">Kalkulator Estimasi Biaya</a>
-            <a href="#kontak" class="mobile-link block px-4 py-2.5 rounded-lg text-base font-medium text-brand-charcoal hover:bg-brand-goldLight hover:text-brand-gold">Kontak & Survei</a>
+        <div id="mobile-menu"
+            class="hidden lg:hidden bg-white border-t border-stone-200 px-4 pt-3 pb-6 space-y-2 shadow-lg">
+            <a href="#beranda"
+                class="mobile-link block px-4 py-2.5 rounded-lg text-base font-medium text-brand-charcoal hover:bg-brand-goldLight hover:text-brand-gold">Beranda</a>
+            <a href="#layanan"
+                class="mobile-link block px-4 py-2.5 rounded-lg text-base font-medium text-brand-charcoal hover:bg-brand-goldLight hover:text-brand-gold">Layanan
+                & Produk</a>
+            <a href="#portofolio"
+                class="mobile-link block px-4 py-2.5 rounded-lg text-base font-medium text-brand-charcoal hover:bg-brand-goldLight hover:text-brand-gold">Portofolio
+                Proyek</a>
+            <a href="#alur-kerja"
+                class="mobile-link block px-4 py-2.5 rounded-lg text-base font-medium text-brand-charcoal hover:bg-brand-goldLight hover:text-brand-gold">Alur
+                Kerja</a>
+            <a href="#kalkulator"
+                class="mobile-link block px-4 py-2.5 rounded-lg text-base font-medium text-brand-charcoal hover:bg-brand-goldLight hover:text-brand-gold">Kalkulator
+                Estimasi Biaya</a>
+            <a href="#kontak"
+                class="mobile-link block px-4 py-2.5 rounded-lg text-base font-medium text-brand-charcoal hover:bg-brand-goldLight hover:text-brand-gold">Kontak
+                & Survei</a>
             <div class="pt-2">
-                <a href="#kontak" class="mobile-link flex justify-center items-center gap-2 w-full bg-brand-gold text-white font-semibold py-3 rounded-xl">
+                <a href="#kontak"
+                    class="mobile-link flex justify-center items-center gap-2 w-full bg-brand-gold text-white font-semibold py-3 rounded-xl">
                     <i class="fa-brands fa-whatsapp"></i> Konsultasi Gratis Sekarang
                 </a>
             </div>
@@ -167,29 +197,37 @@
     <section id="beranda" class="relative overflow-hidden bg-brand-offwhite pt-10 pb-20 lg:py-24">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-                
+
                 <!-- Left Copywriting -->
                 <div class="lg:col-span-6 space-y-6">
-                    <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-brand-goldLight border border-brand-gold/25 text-brand-gold text-xs font-semibold tracking-wide uppercase">
+                    <div
+                        class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-brand-goldLight border border-brand-gold/25 text-brand-gold text-xs font-semibold tracking-wide uppercase">
                         <span class="w-2 h-2 rounded-full bg-brand-gold animate-pulse"></span>
                         Spesialis Interior Design & Custom Furniture
                     </div>
-                    
-                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-[54px] font-bold text-brand-charcoal leading-[1.15]">
-                        Wujudkan Ruang Impian Anda dengan <span class="text-brand-gold italic">Furnitur Custom</span> Presisi
+
+                    <h1
+                        class="font-serif text-4xl sm:text-5xl lg:text-[54px] font-bold text-brand-charcoal leading-[1.15]">
+                        Wujudkan Ruang Impian Anda dengan <span class="text-brand-gold italic">Furnitur Custom</span>
+                        Presisi
                     </h1>
-                    
+
                     <p class="text-stone-600 text-base sm:text-lg leading-relaxed max-w-xl">
-                        TRISNO LIVING menghadirkan solusi desain interior menyeluruh mulai dari <strong>Kitchen Set modern</strong>, <strong>Lemari Pakaian (Wardrobe)</strong>, <strong>Backdrop TV</strong>, hingga paket <em>full furnished</em> hunian dan apartemen dengan material grade terbaik dan pengerjaan workshop berstandar tinggi.
+                        TRISNO LIVING menghadirkan solusi desain interior menyeluruh mulai dari <strong>Kitchen Set
+                            modern</strong>, <strong>Lemari Pakaian (Wardrobe)</strong>, <strong>Backdrop TV</strong>,
+                        hingga paket <em>full furnished</em> hunian dan apartemen dengan material grade terbaik dan
+                        pengerjaan workshop berstandar tinggi.
                     </p>
-                    
+
                     <!-- Action Buttons -->
                     <div class="flex flex-col sm:flex-row gap-4 pt-2">
-                        <a href="#portofolio" class="inline-flex justify-center items-center gap-2.5 bg-brand-charcoal hover:bg-stone-800 text-white font-semibold px-7 py-4 rounded-xl transition-all duration-300 shadow-md">
+                        <a href="#portofolio"
+                            class="inline-flex justify-center items-center gap-2.5 bg-brand-charcoal hover:bg-stone-800 text-white font-semibold px-7 py-4 rounded-xl transition-all duration-300 shadow-md">
                             <span>Lihat Portofolio</span>
                             <i class="fa-solid fa-arrow-right text-sm"></i>
                         </a>
-                        <a href="#kalkulator" class="inline-flex justify-center items-center gap-2.5 bg-white hover:bg-brand-goldLight text-brand-charcoal border border-stone-300 hover:border-brand-gold font-semibold px-7 py-4 rounded-xl transition-all duration-300">
+                        <a href="#kalkulator"
+                            class="inline-flex justify-center items-center gap-2.5 bg-white hover:bg-brand-goldLight text-brand-charcoal border border-stone-300 hover:border-brand-gold font-semibold px-7 py-4 rounded-xl transition-all duration-300">
                             <i class="fa-solid fa-calculator text-brand-gold"></i>
                             <span>Hitung Estimasi Harga</span>
                         </a>
@@ -198,8 +236,8 @@
                     <!-- Trust Metrics -->
                     <div class="grid grid-cols-3 gap-4 pt-6 border-t border-stone-200/90 max-w-lg">
                         <!-- <div> -->
-                            <!-- <p class="font-serif text-2xl sm:text-3xl font-bold text-brand-charcoal">150+</p> -->
-                            <!-- <p class="text-xs sm:text-sm text-stone-500 mt-0.5">Proyek Hunian & Kantor</p> -->
+                        <!-- <p class="font-serif text-2xl sm:text-3xl font-bold text-brand-charcoal">150+</p> -->
+                        <!-- <p class="text-xs sm:text-sm text-stone-500 mt-0.5">Proyek Hunian & Kantor</p> -->
                         <!-- </div> -->
                         <div>
                             <p class="font-serif text-2xl sm:text-3xl font-bold text-brand-gold">100%</p>
@@ -214,22 +252,24 @@
 
                 <!-- Right Hero Image Showcase -->
                 <div class="lg:col-span-6 relative">
-                    <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white aspect-[4/3] sm:aspect-[16/11] lg:aspect-[4/4]">
-                        <img 
-                            src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85" 
-                            alt="Desain Interior Modern Minimalis oleh Trisno Living" 
-                            class="w-full h-full object-cover"
-                            onerror="this.src='https://placehold.co/800x800/1A1A1A/B67B38?text=TRISNO+LIVING+INTERIOR'"
-                        >
-                        <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
-                        
+                    <div
+                        class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white aspect-[4/3] sm:aspect-[16/11] lg:aspect-[4/4]">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85"
+                            alt="Desain Interior Modern Minimalis oleh Trisno Living" class="w-full h-full object-cover"
+                            onerror="this.src='https://placehold.co/800x800/1A1A1A/B67B38?text=TRISNO+LIVING+INTERIOR'">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent">
+                        </div>
+
                         <!-- Floating Badge on Image -->
-                        <div class="absolute bottom-5 left-5 right-5 sm:right-auto bg-white/95 backdrop-blur-md p-4 rounded-2xl shadow-lg border border-stone-100 flex items-center gap-4">
-                            <div class="w-12 h-12 rounded-xl bg-brand-goldLight text-brand-gold flex items-center justify-center text-xl flex-shrink-0">
+                        <div
+                            class="absolute bottom-5 left-5 right-5 sm:right-auto bg-white/95 backdrop-blur-md p-4 rounded-2xl shadow-lg border border-stone-100 flex items-center gap-4">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-brand-goldLight text-brand-gold flex items-center justify-center text-xl flex-shrink-0">
                                 <i class="fa-solid fa-compass-drafting"></i>
                             </div>
                             <div>
-                                <p class="text-xs font-semibold text-brand-gold uppercase tracking-wider">Gratis Survei & Konsultasi</p>
+                                <p class="text-xs font-semibold text-brand-gold uppercase tracking-wider">Gratis Survei
+                                    & Konsultasi</p>
                                 <!-- <p class="text-sm font-bold text-brand-charcoal">Desain 3D Realistis Sebelum Produksi</p> -->
                             </div>
                         </div>
@@ -244,52 +284,66 @@
     <section class="py-16 lg:py-20 bg-white border-y border-stone-200/70">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-2xl mx-auto mb-14">
-                <span class="text-brand-gold font-semibold text-xs uppercase tracking-[0.18em]">Mengapa Memilih Kami</span>
-                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brand-charcoal mt-2">Standar Kualitas & Presisi di Setiap Sudut Ruang</h2>
+                <span class="text-brand-gold font-semibold text-xs uppercase tracking-[0.18em]">Mengapa Memilih
+                    Kami</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brand-charcoal mt-2">Standar Kualitas &
+                    Presisi di Setiap Sudut Ruang</h2>
             </div>
 
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
                 <!-- Card 1 -->
-                <div class="p-7 rounded-2xl bg-brand-offwhite border border-stone-200/80 hover:border-brand-gold/50 transition-all duration-300 group">
-                    <div class="w-14 h-14 rounded-2xl bg-brand-charcoal group-hover:bg-brand-gold text-white flex items-center justify-center text-2xl mb-5 transition-colors">
+                <div
+                    class="p-7 rounded-2xl bg-brand-offwhite border border-stone-200/80 hover:border-brand-gold/50 transition-all duration-300 group">
+                    <div
+                        class="w-14 h-14 rounded-2xl bg-brand-charcoal group-hover:bg-brand-gold text-white flex items-center justify-center text-2xl mb-5 transition-colors">
                         <i class="fa-solid fa-shield-halved"></i>
                     </div>
                     <h3 class="text-lg font-bold text-brand-charcoal mb-2">Material Grade A & Anti Rayap</h3>
                     <p class="text-sm text-stone-600 leading-relaxed">
-                        Menggunakan Multipleks (Plywood) & Blockboard berkualitas tinggi berstandar ekspor dengan perlindungan anti rayap dan kelembapan.
+                        Menggunakan Multipleks (Plywood) & Blockboard berkualitas tinggi berstandar ekspor dengan
+                        perlindungan anti rayap dan kelembapan.
                     </p>
                 </div>
 
                 <!-- Card 2 -->
-                <div class="p-7 rounded-2xl bg-brand-offwhite border border-stone-200/80 hover:border-brand-gold/50 transition-all duration-300 group">
-                    <div class="w-14 h-14 rounded-2xl bg-brand-charcoal group-hover:bg-brand-gold text-white flex items-center justify-center text-2xl mb-5 transition-colors">
+                <div
+                    class="p-7 rounded-2xl bg-brand-offwhite border border-stone-200/80 hover:border-brand-gold/50 transition-all duration-300 group">
+                    <div
+                        class="w-14 h-14 rounded-2xl bg-brand-charcoal group-hover:bg-brand-gold text-white flex items-center justify-center text-2xl mb-5 transition-colors">
                         <i class="fa-solid fa-cube"></i>
                     </div>
                     <h3 class="text-lg font-bold text-brand-charcoal mb-2">Desain Realistis</h3>
                     <p class="text-sm text-stone-600 leading-relaxed">
-                        Visualisasi detail sebelum tahap produksi dimulai, memastikan warna, tekstur HPL/Duco, dan tata letak sesuai ekspektasi Anda.
+                        Visualisasi detail sebelum tahap produksi dimulai, memastikan warna, tekstur HPL/Duco, dan tata
+                        letak sesuai ekspektasi Anda.
                     </p>
                 </div>
 
                 <!-- Card 3 -->
-                <div class="p-7 rounded-2xl bg-brand-offwhite border border-stone-200/80 hover:border-brand-gold/50 transition-all duration-300 group">
-                    <div class="w-14 h-14 rounded-2xl bg-brand-charcoal group-hover:bg-brand-gold text-white flex items-center justify-center text-2xl mb-5 transition-colors">
+                <div
+                    class="p-7 rounded-2xl bg-brand-offwhite border border-stone-200/80 hover:border-brand-gold/50 transition-all duration-300 group">
+                    <div
+                        class="w-14 h-14 rounded-2xl bg-brand-charcoal group-hover:bg-brand-gold text-white flex items-center justify-center text-2xl mb-5 transition-colors">
                         <i class="fa-solid fa-ruler-combined"></i>
                     </div>
                     <h3 class="text-lg font-bold text-brand-charcoal mb-2">Pengerjaan Workshop Presisi</h3>
                     <p class="text-sm text-stone-600 leading-relaxed">
-                        Dikerjakan langsung oleh pengrajin berpengalaman di workshop mandiri kami dengan pemotongan presisi dan finishing rapi tanpa celah.
+                        Dikerjakan langsung oleh pengrajin berpengalaman di workshop mandiri kami dengan pemotongan
+                        presisi dan finishing rapi tanpa celah.
                     </p>
                 </div>
 
                 <!-- Card 4 -->
-                <div class="p-7 rounded-2xl bg-brand-offwhite border border-stone-200/80 hover:border-brand-gold/50 transition-all duration-300 group">
-                    <div class="w-14 h-14 rounded-2xl bg-brand-charcoal group-hover:bg-brand-gold text-white flex items-center justify-center text-2xl mb-5 transition-colors">
+                <div
+                    class="p-7 rounded-2xl bg-brand-offwhite border border-stone-200/80 hover:border-brand-gold/50 transition-all duration-300 group">
+                    <div
+                        class="w-14 h-14 rounded-2xl bg-brand-charcoal group-hover:bg-brand-gold text-white flex items-center justify-center text-2xl mb-5 transition-colors">
                         <i class="fa-solid fa-award"></i>
                     </div>
                     <h3 class="text-lg font-bold text-brand-charcoal mb-2">Garansi Konstruksi & Engsel</h3>
                     <p class="text-sm text-stone-600 leading-relaxed">
-                        Dilengkapi hardware engsel <em>soft-close</em> & rel laci <em>double track</em> premium dengan jaminan garansi pemeliharaan pasca instalasi.
+                        Dilengkapi hardware engsel <em>soft-close</em> & rel laci <em>double track</em> premium dengan
+                        jaminan garansi pemeliharaan pasca instalasi.
                     </p>
                 </div>
             </div>
@@ -301,39 +355,48 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-4">
                 <div class="max-w-2xl">
-                    <span class="text-brand-gold font-semibold text-xs uppercase tracking-[0.18em]">Layanan & Produk Kami</span>
-                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brand-charcoal mt-2">Solusi Furnitur Custom Sesuai Kebutuhan Ruang</h2>
+                    <span class="text-brand-gold font-semibold text-xs uppercase tracking-[0.18em]">Layanan & Produk
+                        Kami</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brand-charcoal mt-2">Solusi Furnitur
+                        Custom Sesuai Kebutuhan Ruang</h2>
                 </div>
                 <p class="text-stone-600 text-sm sm:text-base max-w-md">
-                    Setiap produk dirancang khusus mengikuti ukuran aktual ruangan Anda agar fungsional, ergonomis, dan estetik.
+                    Setiap produk dirancang khusus mengikuti ukuran aktual ruangan Anda agar fungsional, ergonomis, dan
+                    estetik.
                 </p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
                 <!-- Service 1: Kitchen Set -->
-                <div class="bg-white rounded-3xl overflow-hidden border border-stone-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col sm:flex-row">
+                <div
+                    class="bg-white rounded-3xl overflow-hidden border border-stone-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col sm:flex-row">
                     <div class="sm:w-2/5 h-60 sm:h-auto overflow-hidden">
-                        <img 
-                            src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=800&q=80" 
-                            alt="Kitchen Set dan Pantry Custom" 
+                        <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=800&q=80"
+                            alt="Kitchen Set dan Pantry Custom"
                             class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
-                            onerror="this.src='https://placehold.co/600x600/1A1A1A/B67B38?text=Kitchen+Set'"
-                        >
+                            onerror="this.src='https://placehold.co/600x600/1A1A1A/B67B38?text=Kitchen+Set'">
                     </div>
                     <div class="p-7 sm:w-3/5 flex flex-col justify-between">
                         <div>
-                            <span class="text-xs font-bold text-brand-gold uppercase tracking-wider">01 / Dapur Modern</span>
-                            <h3 class="font-serif text-2xl font-bold text-brand-charcoal mt-1 mb-3">Kitchen Set & Pantry Custom</h3>
+                            <span class="text-xs font-bold text-brand-gold uppercase tracking-wider">01 / Dapur
+                                Modern</span>
+                            <h3 class="font-serif text-2xl font-bold text-brand-charcoal mt-1 mb-3">Kitchen Set & Pantry
+                                Custom</h3>
                             <p class="text-sm text-stone-600 leading-relaxed mb-4">
-                                Optimalkan aktivitas memasak dengan kabinet atas-bawah, mini bar, serta <em>top table</em> granit/solid surface yang tahan panas dan mudah dibersihkan.
+                                Optimalkan aktivitas memasak dengan kabinet atas-bawah, mini bar, serta <em>top
+                                    table</em> granit/solid surface yang tahan panas dan mudah dibersihkan.
                             </p>
                             <ul class="space-y-1.5 text-xs text-stone-700 font-medium mb-6">
-                                <li><i class="fa-solid fa-check text-brand-gold mr-2"></i>Kabinet Atas, Bawah & Island Table</li>
-                                <li><i class="fa-solid fa-check text-brand-gold mr-2"></i>Bonus Rak Piring & Sendok Stainless</li>
-                                <li><i class="fa-solid fa-check text-brand-gold mr-2"></i>Engsel Hidrolik Soft-Close</li>
+                                <li><i class="fa-solid fa-check text-brand-gold mr-2"></i>Kabinet Atas, Bawah & Island
+                                    Table</li>
+                                <li><i class="fa-solid fa-check text-brand-gold mr-2"></i>Bonus Rak Piring & Sendok
+                                    Stainless</li>
+                                <li><i class="fa-solid fa-check text-brand-gold mr-2"></i>Engsel Hidrolik Soft-Close
+                                </li>
                             </ul>
                         </div>
-                        <a href="#kalkulator" onclick="selectCalculatorPreset('kitchen')" class="inline-flex items-center gap-2 text-sm font-bold text-brand-charcoal hover:text-brand-gold transition-colors">
+                        <a href="#kalkulator" onclick="selectCalculatorPreset('kitchen')"
+                            class="inline-flex items-center gap-2 text-sm font-bold text-brand-charcoal hover:text-brand-gold transition-colors">
                             <span>Hitung Estimasi Kitchen Set</span>
                             <i class="fa-solid fa-arrow-right"></i>
                         </a>
@@ -341,29 +404,35 @@
                 </div>
 
                 <!-- Service 2: Wardrobe -->
-                <div class="bg-white rounded-3xl overflow-hidden border border-stone-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col sm:flex-row">
+                <div
+                    class="bg-white rounded-3xl overflow-hidden border border-stone-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col sm:flex-row">
                     <div class="sm:w-2/5 h-60 sm:h-auto overflow-hidden">
-                        <img 
-                            src="https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=800&q=80" 
-                            alt="Wardrobe dan Walk-in Closet" 
+                        <img src="https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=800&q=80"
+                            alt="Wardrobe dan Walk-in Closet"
                             class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
-                            onerror="this.src='https://placehold.co/600x600/1A1A1A/B67B38?text=Wardrobe+Custom'"
-                        >
+                            onerror="this.src='https://placehold.co/600x600/1A1A1A/B67B38?text=Wardrobe+Custom'">
                     </div>
                     <div class="p-7 sm:w-3/5 flex flex-col justify-between">
                         <div>
-                            <span class="text-xs font-bold text-brand-gold uppercase tracking-wider">02 / Kamar Tidur</span>
-                            <h3 class="font-serif text-2xl font-bold text-brand-charcoal mt-1 mb-3">Wardrobe & Walk-in Closet</h3>
+                            <span class="text-xs font-bold text-brand-gold uppercase tracking-wider">02 / Kamar
+                                Tidur</span>
+                            <h3 class="font-serif text-2xl font-bold text-brand-charcoal mt-1 mb-3">Wardrobe & Walk-in
+                                Closet</h3>
                             <p class="text-sm text-stone-600 leading-relaxed mb-4">
-                                Lemari pakaian tinggi hingga plafon (<em>full ceiling</em>) dengan pintu sliding atau swing, cermin full-body, serta integrasi lampu LED sensor yang mewah.
+                                Lemari pakaian tinggi hingga plafon (<em>full ceiling</em>) dengan pintu sliding atau
+                                swing, cermin full-body, serta integrasi lampu LED sensor yang mewah.
                             </p>
                             <ul class="space-y-1.5 text-xs text-stone-700 font-medium mb-6">
-                                <li><i class="fa-solid fa-check text-brand-gold mr-2"></i>Pintu Sliding, Swing, atau Kaca Aluminium</li>
-                                <li><i class="fa-solid fa-check text-brand-gold mr-2"></i>Kompartemen Gantung, Laci & Brankas</li>
-                                <li><i class="fa-solid fa-check text-brand-gold mr-2"></i>Integrasi Meja Rias & Dipan Custom</li>
+                                <li><i class="fa-solid fa-check text-brand-gold mr-2"></i>Pintu Sliding, Swing, atau
+                                    Kaca Aluminium</li>
+                                <li><i class="fa-solid fa-check text-brand-gold mr-2"></i>Kompartemen Gantung, Laci &
+                                    Brankas</li>
+                                <li><i class="fa-solid fa-check text-brand-gold mr-2"></i>Integrasi Meja Rias & Dipan
+                                    Custom</li>
                             </ul>
                         </div>
-                        <a href="#kalkulator" onclick="selectCalculatorPreset('wardrobe')" class="inline-flex items-center gap-2 text-sm font-bold text-brand-charcoal hover:text-brand-gold transition-colors">
+                        <a href="#kalkulator" onclick="selectCalculatorPreset('wardrobe')"
+                            class="inline-flex items-center gap-2 text-sm font-bold text-brand-charcoal hover:text-brand-gold transition-colors">
                             <span>Hitung Estimasi Wardrobe</span>
                             <i class="fa-solid fa-arrow-right"></i>
                         </a>
@@ -371,29 +440,35 @@
                 </div>
 
                 <!-- Service 3: Backdrop TV & Living Room -->
-                <div class="bg-white rounded-3xl overflow-hidden border border-stone-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col sm:flex-row">
+                <div
+                    class="bg-white rounded-3xl overflow-hidden border border-stone-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col sm:flex-row">
                     <div class="sm:w-2/5 h-60 sm:h-auto overflow-hidden">
-                        <img 
-                            src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80" 
-                            alt="Backdrop TV dan Credenza" 
+                        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80"
+                            alt="Backdrop TV dan Credenza"
                             class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
-                            onerror="this.src='https://placehold.co/600x600/1A1A1A/B67B38?text=Backdrop+TV'"
-                        >
+                            onerror="this.src='https://placehold.co/600x600/1A1A1A/B67B38?text=Backdrop+TV'">
                     </div>
                     <div class="p-7 sm:w-3/5 flex flex-col justify-between">
                         <div>
-                            <span class="text-xs font-bold text-brand-gold uppercase tracking-wider">03 / Ruang Keluarga</span>
-                            <h3 class="font-serif text-2xl font-bold text-brand-charcoal mt-1 mb-3">Backdrop TV, Wall Panel & Credenza</h3>
+                            <span class="text-xs font-bold text-brand-gold uppercase tracking-wider">03 / Ruang
+                                Keluarga</span>
+                            <h3 class="font-serif text-2xl font-bold text-brand-charcoal mt-1 mb-3">Backdrop TV, Wall
+                                Panel & Credenza</h3>
                             <p class="text-sm text-stone-600 leading-relaxed mb-4">
-                                Percantik focal point ruang keluarga Anda dengan kombinasi WPC wall panel, motif marmer PVC/HPL, manajemen kabel tersembunyi, dan ambien warm LED.
+                                Percantik focal point ruang keluarga Anda dengan kombinasi WPC wall panel, motif marmer
+                                PVC/HPL, manajemen kabel tersembunyi, dan ambien warm LED.
                             </p>
                             <ul class="space-y-1.5 text-xs text-stone-700 font-medium mb-6">
-                                <li><i class="fa-solid fa-check text-brand-gold mr-2"></i>Sistem Kabel Tersembunyi (Hidden Cable)</li>
-                                <li><i class="fa-solid fa-check text-brand-gold mr-2"></i>Aksen Fluted Panel & Warm LED Strip</li>
-                                <li><i class="fa-solid fa-check text-brand-gold mr-2"></i>Partisi Penyekat Ruangan Minimalis</li>
+                                <li><i class="fa-solid fa-check text-brand-gold mr-2"></i>Sistem Kabel Tersembunyi
+                                    (Hidden Cable)</li>
+                                <li><i class="fa-solid fa-check text-brand-gold mr-2"></i>Aksen Fluted Panel & Warm LED
+                                    Strip</li>
+                                <li><i class="fa-solid fa-check text-brand-gold mr-2"></i>Partisi Penyekat Ruangan
+                                    Minimalis</li>
                             </ul>
                         </div>
-                        <a href="#kalkulator" onclick="selectCalculatorPreset('backdrop')" class="inline-flex items-center gap-2 text-sm font-bold text-brand-charcoal hover:text-brand-gold transition-colors">
+                        <a href="#kalkulator" onclick="selectCalculatorPreset('backdrop')"
+                            class="inline-flex items-center gap-2 text-sm font-bold text-brand-charcoal hover:text-brand-gold transition-colors">
                             <span>Hitung Estimasi Backdrop TV</span>
                             <i class="fa-solid fa-arrow-right"></i>
                         </a>
@@ -401,29 +476,35 @@
                 </div>
 
                 <!-- Service 4: Full Furnished Interior -->
-                <div class="bg-white rounded-3xl overflow-hidden border border-stone-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col sm:flex-row">
+                <div
+                    class="bg-white rounded-3xl overflow-hidden border border-stone-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col sm:flex-row">
                     <div class="sm:w-2/5 h-60 sm:h-auto overflow-hidden">
-                        <img 
-                            src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80" 
-                            alt="Paket Interior Full Furnished" 
+                        <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80"
+                            alt="Paket Interior Full Furnished"
                             class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
-                            onerror="this.src='https://placehold.co/600x600/1A1A1A/B67B38?text=Full+Interior'"
-                        >
+                            onerror="this.src='https://placehold.co/600x600/1A1A1A/B67B38?text=Full+Interior'">
                     </div>
                     <div class="p-7 sm:w-3/5 flex flex-col justify-between">
                         <div>
-                            <span class="text-xs font-bold text-brand-gold uppercase tracking-wider">04 / Paket Lengkap</span>
-                            <h3 class="font-serif text-2xl font-bold text-brand-charcoal mt-1 mb-3">Desain Interior Full Furnished</h3>
+                            <span class="text-xs font-bold text-brand-gold uppercase tracking-wider">04 / Paket
+                                Lengkap</span>
+                            <h3 class="font-serif text-2xl font-bold text-brand-charcoal mt-1 mb-3">Desain Interior Full
+                                Furnished</h3>
                             <p class="text-sm text-stone-600 leading-relaxed mb-4">
-                                Terima beres untuk rumah baru, unit apartemen (Studio, 1BR, 2BR), maupun ruang kantor. Konsep selaras dari ruang tamu, dapur, hingga kamar tidur utama.
+                                Terima beres untuk rumah baru, unit apartemen (Studio, 1BR, 2BR), maupun ruang kantor.
+                                Konsep selaras dari ruang tamu, dapur, hingga kamar tidur utama.
                             </p>
                             <ul class="space-y-1.5 text-xs text-stone-700 font-medium mb-6">
-                                <li><i class="fa-solid fa-check text-brand-gold mr-2"></i>Harga Paket Lebih Hemat & Transparan</li>
-                                <li><i class="fa-solid fa-check text-brand-gold mr-2"></i>Gratis Jasa Desain Interior & Moodboard</li>
-                                <li><i class="fa-solid fa-check text-brand-gold mr-2"></i>Supervisi Instalasi Hingga Siap Huni</li>
+                                <li><i class="fa-solid fa-check text-brand-gold mr-2"></i>Harga Paket Lebih Hemat &
+                                    Transparan</li>
+                                <li><i class="fa-solid fa-check text-brand-gold mr-2"></i>Gratis Jasa Desain Interior &
+                                    Moodboard</li>
+                                <li><i class="fa-solid fa-check text-brand-gold mr-2"></i>Supervisi Instalasi Hingga
+                                    Siap Huni</li>
                             </ul>
                         </div>
-                        <a href="#kalkulator" onclick="selectCalculatorPreset('apartment')" class="inline-flex items-center gap-2 text-sm font-bold text-brand-charcoal hover:text-brand-gold transition-colors">
+                        <a href="#kalkulator" onclick="selectCalculatorPreset('apartment')"
+                            class="inline-flex items-center gap-2 text-sm font-bold text-brand-charcoal hover:text-brand-gold transition-colors">
                             <span>Hitung Estimasi Paket Lengkap</span>
                             <i class="fa-solid fa-arrow-right"></i>
                         </a>
@@ -438,7 +519,8 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-2xl mx-auto mb-10">
                 <span class="text-brand-gold font-semibold text-xs uppercase tracking-[0.18em]">Karya Terpilih</span>
-                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brand-charcoal mt-2">Portofolio Proyek TRISNO LIVING</h2>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brand-charcoal mt-2">Portofolio Proyek TRISNO
+                    LIVING</h2>
                 <p class="text-stone-600 text-sm sm:text-base mt-3">
                     Klik pada setiap proyek untuk melihat detail spesifikasi material, ukuran, dan durasi pengerjaan.
                 </p>
@@ -446,19 +528,24 @@
 
             <!-- Category Filter Buttons -->
             <div class="flex flex-wrap justify-center gap-2.5 mb-12" id="portfolio-filters">
-                <button data-filter="all" class="filter-btn active px-5 py-2.5 rounded-full text-sm font-semibold bg-brand-charcoal text-white transition-all">
+                <button data-filter="all"
+                    class="filter-btn active px-5 py-2.5 rounded-full text-sm font-semibold bg-brand-charcoal text-white transition-all">
                     Semua Proyek
                 </button>
-                <button data-filter="kitchen" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold bg-brand-offwhite text-stone-700 hover:bg-brand-goldLight hover:text-brand-gold border border-stone-200 transition-all">
+                <button data-filter="kitchen"
+                    class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold bg-brand-offwhite text-stone-700 hover:bg-brand-goldLight hover:text-brand-gold border border-stone-200 transition-all">
                     Kitchen Set
                 </button>
-                <button data-filter="wardrobe" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold bg-brand-offwhite text-stone-700 hover:bg-brand-goldLight hover:text-brand-gold border border-stone-200 transition-all">
+                <button data-filter="wardrobe"
+                    class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold bg-brand-offwhite text-stone-700 hover:bg-brand-goldLight hover:text-brand-gold border border-stone-200 transition-all">
                     Wardrobe & Kamar
                 </button>
-                <button data-filter="living" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold bg-brand-offwhite text-stone-700 hover:bg-brand-goldLight hover:text-brand-gold border border-stone-200 transition-all">
+                <button data-filter="living"
+                    class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold bg-brand-offwhite text-stone-700 hover:bg-brand-goldLight hover:text-brand-gold border border-stone-200 transition-all">
                     Ruang Keluarga
                 </button>
-                <button data-filter="full" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold bg-brand-offwhite text-stone-700 hover:bg-brand-goldLight hover:text-brand-gold border border-stone-200 transition-all">
+                <button data-filter="full"
+                    class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold bg-brand-offwhite text-stone-700 hover:bg-brand-goldLight hover:text-brand-gold border border-stone-200 transition-all">
                     Full Interior
                 </button>
             </div>
@@ -475,7 +562,8 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-2xl mx-auto mb-16">
                 <span class="text-brand-gold font-semibold text-xs uppercase tracking-[0.18em]">Proses Transparan</span>
-                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2">4 Langkah Mudah Mewujudkan Ruang Impian</h2>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2">4 Langkah Mudah Mewujudkan Ruang
+                    Impian</h2>
                 <p class="text-stone-400 text-sm sm:text-base mt-3">
                     Alur kerja terstruktur dari pengukuran awal hingga instalasi rapi di lokasi Anda.
                 </p>
@@ -483,38 +571,46 @@
 
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
                 <!-- Step 1 -->
-                <div class="relative p-7 rounded-2xl bg-white/5 border border-white/10 hover:border-brand-gold/60 transition-all">
+                <div
+                    class="relative p-7 rounded-2xl bg-white/5 border border-white/10 hover:border-brand-gold/60 transition-all">
                     <span class="font-serif text-5xl font-bold text-brand-gold/30 block mb-4">01</span>
                     <h3 class="text-lg font-bold text-white mb-2">Konsultasi & Survei Lokasi</h3>
                     <p class="text-sm text-stone-300 leading-relaxed">
-                        Diskusi kebutuhan ruang, referensi desain, serta tim kami datang langsung mengukur dimensi presisi di lokasi Anda.
+                        Diskusi kebutuhan ruang, referensi desain, serta tim kami datang langsung mengukur dimensi
+                        presisi di lokasi Anda.
                     </p>
                 </div>
 
                 <!-- Step 2 -->
-                <div class="relative p-7 rounded-2xl bg-white/5 border border-white/10 hover:border-brand-gold/60 transition-all">
+                <div
+                    class="relative p-7 rounded-2xl bg-white/5 border border-white/10 hover:border-brand-gold/60 transition-all">
                     <span class="font-serif text-5xl font-bold text-brand-gold/30 block mb-4">02</span>
-                    <h3 class="text-lg font-bold text-white mb-2">Desain 3D & Rincian RAB</h3>
+                    <h3 class="text-lg font-bold text-white mb-2">Desain & Rincian RAB</h3>
                     <p class="text-sm text-stone-300 leading-relaxed">
-                        Pembuatan gambar kerja & visualisasi 3D disertai Rencana Anggaran Biaya (RAB) transparan sesuai pilihan material Anda.
+                        Pembuatan gambar kerja & visualisasi disertai Rencana Anggaran Biaya (RAB) transparan sesuai
+                        pilihan material Anda.
                     </p>
                 </div>
 
                 <!-- Step 3 -->
-                <div class="relative p-7 rounded-2xl bg-white/5 border border-white/10 hover:border-brand-gold/60 transition-all">
+                <div
+                    class="relative p-7 rounded-2xl bg-white/5 border border-white/10 hover:border-brand-gold/60 transition-all">
                     <span class="font-serif text-5xl font-bold text-brand-gold/30 block mb-4">03</span>
                     <h3 class="text-lg font-bold text-white mb-2">Produksi di Workshop</h3>
                     <p class="text-sm text-stone-300 leading-relaxed">
-                        Proses perakitan dan finishing HPL/Duco di workshop TRISNO LIVING dengan kontrol kualitas ketat selama 2–4 minggu.
+                        Proses perakitan dan finishing HPL/Duco di workshop TRISNO LIVING dengan kontrol kualitas ketat
+                        selama 2–4 minggu.
                     </p>
                 </div>
 
                 <!-- Step 4 -->
-                <div class="relative p-7 rounded-2xl bg-white/5 border border-white/10 hover:border-brand-gold/60 transition-all">
+                <div
+                    class="relative p-7 rounded-2xl bg-white/5 border border-white/10 hover:border-brand-gold/60 transition-all">
                     <span class="font-serif text-5xl font-bold text-brand-gold/30 block mb-4">04</span>
                     <h3 class="text-lg font-bold text-white mb-2">Pengiriman & Instalasi Rapi</h3>
                     <p class="text-sm text-stone-300 leading-relaxed">
-                        Pengiriman aman dan pemasangan oleh tim installer profesional hingga bersih, berfungsi sempurna, dan serah terima garansi.
+                        Pengiriman aman dan pemasangan oleh tim installer profesional hingga bersih, berfungsi sempurna,
+                        dan serah terima garansi.
                     </p>
                 </div>
             </div>
@@ -526,33 +622,39 @@
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-2xl mx-auto mb-12">
                 <span class="text-brand-gold font-semibold text-xs uppercase tracking-[0.18em]">Simulasi Anggaran</span>
-                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brand-charcoal mt-2">Kalkulator Estimasi Biaya Custom Furniture</h2>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brand-charcoal mt-2">Kalkulator Estimasi Biaya
+                    Custom Furniture</h2>
                 <p class="text-stone-600 text-sm sm:text-base mt-3">
                     Dapatkan gambaran awal investasi interior Anda secara instan sebelum jadwalkan survei gratis.
                 </p>
             </div>
 
-            <div class="bg-white rounded-3xl shadow-xl border border-stone-200/80 overflow-hidden grid grid-cols-1 lg:grid-cols-12">
-                
+            <div
+                class="bg-white rounded-3xl shadow-xl border border-stone-200/80 overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+
                 <!-- Left Form Inputs -->
                 <div class="lg:col-span-7 p-7 sm:p-10 space-y-7">
                     <!-- 1. Pilih Kategori Produk -->
                     <div>
                         <label class="block text-sm font-bold text-brand-charcoal mb-3">1. Pilih Kategori Produk</label>
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="calc-category-group">
-                            <button type="button" data-cat="kitchen" class="calc-cat-btn active text-left p-4 rounded-xl border-2 border-brand-gold bg-brand-goldLight/60 transition-all">
+                            <button type="button" data-cat="kitchen"
+                                class="calc-cat-btn active text-left p-4 rounded-xl border-2 border-brand-gold bg-brand-goldLight/60 transition-all">
                                 <div class="font-bold text-sm text-brand-charcoal">Kitchen Set (Atas & Bawah)</div>
                                 <div class="text-xs text-stone-500 mt-0.5">Satuan: Meter Lari (m')</div>
                             </button>
-                            <button type="button" data-cat="wardrobe" class="calc-cat-btn text-left p-4 rounded-xl border border-stone-200 hover:border-brand-gold transition-all">
+                            <button type="button" data-cat="wardrobe"
+                                class="calc-cat-btn text-left p-4 rounded-xl border border-stone-200 hover:border-brand-gold transition-all">
                                 <div class="font-bold text-sm text-brand-charcoal">Lemari Pakaian / Wardrobe</div>
                                 <div class="text-xs text-stone-500 mt-0.5">Satuan: Meter Persegi (m²)</div>
                             </button>
-                            <button type="button" data-cat="backdrop" class="calc-cat-btn text-left p-4 rounded-xl border border-stone-200 hover:border-brand-gold transition-all">
+                            <button type="button" data-cat="backdrop"
+                                class="calc-cat-btn text-left p-4 rounded-xl border border-stone-200 hover:border-brand-gold transition-all">
                                 <div class="font-bold text-sm text-brand-charcoal">Backdrop TV & Credenza</div>
                                 <div class="text-xs text-stone-500 mt-0.5">Satuan: Meter Persegi (m²)</div>
                             </button>
-                            <button type="button" data-cat="apartment" class="calc-cat-btn text-left p-4 rounded-xl border border-stone-200 hover:border-brand-gold transition-all">
+                            <button type="button" data-cat="apartment"
+                                class="calc-cat-btn text-left p-4 rounded-xl border border-stone-200 hover:border-brand-gold transition-all">
                                 <div class="font-bold text-sm text-brand-charcoal">Paket Full Apartemen / Rumah</div>
                                 <div class="text-xs text-stone-500 mt-0.5">Satuan: Luas Lantai (m²)</div>
                             </button>
@@ -561,17 +663,21 @@
 
                     <!-- 2. Pilih Jenis Finishing -->
                     <div>
-                        <label class="block text-sm font-bold text-brand-charcoal mb-3">2. Pilih Spesifikasi Finishing (Rangka Multipleks 18mm)</label>
+                        <label class="block text-sm font-bold text-brand-charcoal mb-3">2. Pilih Spesifikasi Finishing
+                            (Rangka Multipleks 18mm)</label>
                         <div class="grid grid-cols-1 sm:grid-cols-3 gap-3" id="calc-finish-group">
-                            <button type="button" data-finish="hpl_std" class="calc-finish-btn active p-3.5 rounded-xl border-2 border-brand-gold bg-brand-goldLight/60 text-left transition-all">
+                            <button type="button" data-finish="hpl_std"
+                                class="calc-finish-btn active p-3.5 rounded-xl border-2 border-brand-gold bg-brand-goldLight/60 text-left transition-all">
                                 <div class="font-bold text-sm text-brand-charcoal">HPL Standard</div>
                                 <div class="text-[11px] text-stone-600 mt-0.5">Warna solid / tekstur dasar</div>
                             </button>
-                            <button type="button" data-finish="hpl_prem" class="calc-finish-btn p-3.5 rounded-xl border border-stone-200 hover:border-brand-gold text-left transition-all">
+                            <button type="button" data-finish="hpl_prem"
+                                class="calc-finish-btn p-3.5 rounded-xl border border-stone-200 hover:border-brand-gold text-left transition-all">
                                 <div class="font-bold text-sm text-brand-charcoal">HPL Woodgrain / Taco</div>
                                 <div class="text-[11px] text-stone-600 mt-0.5">Serat kayu premium & edgings</div>
                             </button>
-                            <button type="button" data-finish="duco" class="calc-finish-btn p-3.5 rounded-xl border border-stone-200 hover:border-brand-gold text-left transition-all">
+                            <button type="button" data-finish="duco"
+                                class="calc-finish-btn p-3.5 rounded-xl border border-stone-200 hover:border-brand-gold text-left transition-all">
                                 <div class="font-bold text-sm text-brand-charcoal">Cat Duco / Semi-Classic</div>
                                 <div class="text-[11px] text-stone-600 mt-0.5">Finishing semprot halus mewah</div>
                             </button>
@@ -581,10 +687,14 @@
                     <!-- 3. Slider Dimensi -->
                     <div>
                         <div class="flex justify-between items-center mb-2">
-                            <label for="calc-dimension" class="text-sm font-bold text-brand-charcoal">3. Estimasi Panjang / Luas Bidang</label>
-                            <span id="calc-dimension-display" class="px-3.5 py-1 rounded-lg bg-brand-charcoal text-white font-bold text-sm">3 Meter Lari</span>
+                            <label for="calc-dimension" class="text-sm font-bold text-brand-charcoal">3. Estimasi
+                                Panjang / Luas Bidang</label>
+                            <span id="calc-dimension-display"
+                                class="px-3.5 py-1 rounded-lg bg-brand-charcoal text-white font-bold text-sm">3 Meter
+                                Lari</span>
                         </div>
-                        <input type="range" id="calc-dimension" min="1" max="15" step="0.5" value="3" class="w-full my-2">
+                        <input type="range" id="calc-dimension" min="1" max="15" step="0.5" value="3"
+                            class="w-full my-2">
                         <div class="flex justify-between text-xs text-stone-400">
                             <span id="calc-min-label">1 m'</span>
                             <span id="calc-mid-label">8 m'</span>
@@ -596,25 +706,30 @@
                 <!-- Right Result Output -->
                 <div class="lg:col-span-5 bg-brand-charcoal text-white p-7 sm:p-10 flex flex-col justify-between">
                     <div>
-                        <span class="inline-block px-3 py-1 rounded-full bg-brand-gold/20 text-brand-gold text-xs font-semibold uppercase tracking-wider mb-4">
+                        <span
+                            class="inline-block px-3 py-1 rounded-full bg-brand-gold/20 text-brand-gold text-xs font-semibold uppercase tracking-wider mb-4">
                             Perkiraan Investasi
                         </span>
                         <h3 id="calc-summary-title" class="text-xl font-bold text-white">Kitchen Set (Atas & Bawah)</h3>
-                        <p id="calc-summary-spec" class="text-sm text-stone-400 mt-1">Finishing HPL Standard • Ukuran 3 m'</p>
+                        <p id="calc-summary-spec" class="text-sm text-stone-400 mt-1">Finishing HPL Standard • Ukuran 3
+                            m'</p>
 
                         <div class="my-8 p-6 rounded-2xl bg-white/5 border border-white/10">
                             <p class="text-xs text-stone-400 uppercase tracking-wider">Kisaran Estimasi Biaya</p>
-                            <p id="calc-price-range" class="font-serif text-2xl sm:text-3xl font-bold text-brand-gold mt-2">
+                            <p id="calc-price-range"
+                                class="font-serif text-2xl sm:text-3xl font-bold text-brand-gold mt-2">
                                 Rp 10.500.000 – Rp 12.600.000
                             </p>
                             <p class="text-xs text-stone-400 mt-3 leading-relaxed">
-                                *Sudah termasuk rangka Multipleks 18mm anti rayap, engsel <em>soft-close</em>, instalasi, serta gratis desain 3D.
+                                *Sudah termasuk rangka Multipleks 18mm anti rayap, engsel <em>soft-close</em>,
+                                instalasi, serta gratis desain 3D.
                             </p>
                         </div>
                     </div>
 
                     <div class="space-y-3">
-                        <button type="button" onclick="sendEstimateToWhatsApp()" class="w-full py-4 px-6 rounded-xl bg-brand-gold hover:bg-brand-goldHover text-white font-bold text-sm flex items-center justify-center gap-2.5 transition-all shadow-lg">
+                        <button type="button" onclick="sendEstimateToWhatsApp()"
+                            class="w-full py-4 px-6 rounded-xl bg-brand-gold hover:bg-brand-goldHover text-white font-bold text-sm flex items-center justify-center gap-2.5 transition-all shadow-lg">
                             <i class="fa-brands fa-whatsapp text-lg"></i>
                             <span>Kirim Hasil Estimasi ke WhatsApp</span>
                         </button>
@@ -632,25 +747,33 @@
     <section class="py-20 lg:py-24 bg-white border-t border-stone-200/70">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
-                
+
                 <!-- Testimonials Column -->
                 <div class="lg:col-span-6 space-y-6">
                     <div>
-                        <span class="text-brand-gold font-semibold text-xs uppercase tracking-[0.18em]">Kata Klien Kami</span>
-                        <h2 class="font-serif text-3xl font-bold text-brand-charcoal mt-2">Kepercayaan dari Ratusan Pemilik Hunian</h2>
+                        <span class="text-brand-gold font-semibold text-xs uppercase tracking-[0.18em]">Kata Klien
+                            Kami</span>
+                        <h2 class="font-serif text-3xl font-bold text-brand-charcoal mt-2">Kepercayaan dari Ratusan
+                            Pemilik Hunian</h2>
                     </div>
 
                     <div class="space-y-5">
                         <!-- Testimonial 1 -->
                         <div class="p-6 rounded-2xl bg-brand-offwhite border border-stone-200/80">
                             <div class="flex items-center gap-1 text-brand-gold text-sm mb-3">
-                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i>
                             </div>
                             <p class="text-sm text-stone-700 italic leading-relaxed mb-4">
-                                "Hasil kitchen set dan lemari pakaian dari TRISNO LIVING sangat rapi, persis sama dengan gambar 3D yang diajukan di awal. Edging HPL-nya halus dan tim pemasangannya sangat sopan serta bersih."
+                                "Hasil kitchen set dan lemari pakaian dari TRISNO LIVING sangat rapi, persis sama dengan
+                                gambar 3D yang diajukan di awal. Edging HPL-nya halus dan tim pemasangannya sangat sopan
+                                serta bersih."
                             </p>
                             <div class="flex items-center gap-3">
-                                <div class="w-10 h-10 rounded-full bg-brand-charcoal text-white font-bold flex items-center justify-center text-sm">AR</div>
+                                <div
+                                    class="w-10 h-10 rounded-full bg-brand-charcoal text-white font-bold flex items-center justify-center text-sm">
+                                    AR</div>
                                 <div>
                                     <p class="text-sm font-bold text-brand-charcoal">Ibu Anita Rahmawati</p>
                                     <p class="text-xs text-stone-500">Cluster Savia, BSD City</p>
@@ -661,13 +784,19 @@
                         <!-- Testimonial 2 -->
                         <div class="p-6 rounded-2xl bg-brand-offwhite border border-stone-200/80">
                             <div class="flex items-center gap-1 text-brand-gold text-sm mb-3">
-                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i>
                             </div>
                             <p class="text-sm text-stone-700 italic leading-relaxed mb-4">
-                                "Pesan paket full furnished untuk apartemen 2BR saya. Ruangannya yang tadinya terasa sempit jadi jauh lebih lega karena penataan storage tersembunyinya pintar. Sangat direkomendasikan!"
+                                "Pesan paket full furnished untuk apartemen 2BR saya. Ruangannya yang tadinya terasa
+                                sempit jadi jauh lebih lega karena penataan storage tersembunyinya pintar. Sangat
+                                direkomendasikan!"
                             </p>
                             <div class="flex items-center gap-3">
-                                <div class="w-10 h-10 rounded-full bg-brand-gold text-white font-bold flex items-center justify-center text-sm">BP</div>
+                                <div
+                                    class="w-10 h-10 rounded-full bg-brand-gold text-white font-bold flex items-center justify-center text-sm">
+                                    BP</div>
                                 <div>
                                     <p class="text-sm font-bold text-brand-charcoal">Bapak Budi Pratama</p>
                                     <p class="text-xs text-stone-500">Apartemen Bintaro Plaza Residence</p>
@@ -680,52 +809,75 @@
                 <!-- FAQ Accordion Column -->
                 <div class="lg:col-span-6 space-y-6">
                     <div>
-                        <span class="text-brand-gold font-semibold text-xs uppercase tracking-[0.18em]">Pertanyaan Umum (FAQ)</span>
-                        <h2 class="font-serif text-3xl font-bold text-brand-charcoal mt-2">Informasi Seputar Pemesanan</h2>
+                        <span class="text-brand-gold font-semibold text-xs uppercase tracking-[0.18em]">Pertanyaan Umum
+                            (FAQ)</span>
+                        <h2 class="font-serif text-3xl font-bold text-brand-charcoal mt-2">Informasi Seputar Pemesanan
+                        </h2>
                     </div>
 
                     <div class="space-y-3" id="faq-container">
                         <!-- FAQ 1 -->
                         <div class="faq-item rounded-2xl border border-stone-200 overflow-hidden">
-                            <button type="button" class="faq-toggle w-full flex justify-between items-center p-5 text-left font-bold text-sm sm:text-base text-brand-charcoal bg-brand-offwhite hover:bg-stone-100 transition-colors">
+                            <button type="button"
+                                class="faq-toggle w-full flex justify-between items-center p-5 text-left font-bold text-sm sm:text-base text-brand-charcoal bg-brand-offwhite hover:bg-stone-100 transition-colors">
                                 <span>Apakah survei lokasi dan konsultasi awal dikenakan biaya?</span>
-                                <i class="fa-solid fa-chevron-down text-brand-gold transition-transform duration-300"></i>
+                                <i
+                                    class="fa-solid fa-chevron-down text-brand-gold transition-transform duration-300"></i>
                             </button>
-                            <div class="faq-content px-5 py-4 text-sm text-stone-600 leading-relaxed bg-white border-t border-stone-100">
-                                <strong>Gratis</strong> untuk wilayah Jabodetabek (Jakarta, Tangerang Selatan, Tangerang, Depok, Bekasi, Bogor). Tim kami akan datang mengukur ruangan dan membawakan sampel katalog HPL secara langsung.
+                            <div
+                                class="faq-content px-5 py-4 text-sm text-stone-600 leading-relaxed bg-white border-t border-stone-100">
+                                <strong>Gratis</strong> untuk wilayah Jabodetabek (Jakarta, Tangerang Selatan,
+                                Tangerang, Depok, Bekasi, Bogor). Tim kami akan datang mengukur ruangan dan membawakan
+                                sampel katalog HPL secara langsung.
                             </div>
                         </div>
 
                         <!-- FAQ 2 -->
                         <div class="faq-item rounded-2xl border border-stone-200 overflow-hidden">
-                            <button type="button" class="faq-toggle w-full flex justify-between items-center p-5 text-left font-bold text-sm sm:text-base text-brand-charcoal bg-brand-offwhite hover:bg-stone-100 transition-colors">
+                            <button type="button"
+                                class="faq-toggle w-full flex justify-between items-center p-5 text-left font-bold text-sm sm:text-base text-brand-charcoal bg-brand-offwhite hover:bg-stone-100 transition-colors">
                                 <span>Material dasar apa yang digunakan TRISNO LIVING?</span>
-                                <i class="fa-solid fa-chevron-down text-brand-gold transition-transform duration-300"></i>
+                                <i
+                                    class="fa-solid fa-chevron-down text-brand-gold transition-transform duration-300"></i>
                             </button>
-                            <div class="faq-content hidden px-5 py-4 text-sm text-stone-600 leading-relaxed bg-white border-t border-stone-100">
-                                Kami menggunakan bahan dasar <strong>Multipleks (Plywood) & Blockboard tebal 18mm Grade A</strong> yang kokoh, tahan beban, dan anti lembap (bukan serbuk kayu/particle board murah). Untuk area basah bawah sink dapur, kami juga menyediakan opsi PVC Board tahan air.
+                            <div
+                                class="faq-content hidden px-5 py-4 text-sm text-stone-600 leading-relaxed bg-white border-t border-stone-100">
+                                Kami menggunakan bahan dasar <strong>Multipleks (Plywood) & Blockboard tebal 18mm Grade
+                                    A</strong> yang kokoh, tahan beban, dan anti lembap (bukan serbuk kayu/particle
+                                board murah). Untuk area basah bawah sink dapur, kami juga menyediakan opsi PVC Board
+                                tahan air.
                             </div>
                         </div>
 
                         <!-- FAQ 3 -->
                         <div class="faq-item rounded-2xl border border-stone-200 overflow-hidden">
-                            <button type="button" class="faq-toggle w-full flex justify-between items-center p-5 text-left font-bold text-sm sm:text-base text-brand-charcoal bg-brand-offwhite hover:bg-stone-100 transition-colors">
+                            <button type="button"
+                                class="faq-toggle w-full flex justify-between items-center p-5 text-left font-bold text-sm sm:text-base text-brand-charcoal bg-brand-offwhite hover:bg-stone-100 transition-colors">
                                 <span>Berapa lama estimasi waktu produksi hingga instalasi?</span>
-                                <i class="fa-solid fa-chevron-down text-brand-gold transition-transform duration-300"></i>
+                                <i
+                                    class="fa-solid fa-chevron-down text-brand-gold transition-transform duration-300"></i>
                             </button>
-                            <div class="faq-content hidden px-5 py-4 text-sm text-stone-600 leading-relaxed bg-white border-t border-stone-100">
-                                Untuk item satuan seperti Kitchen Set, Wardrobe, atau Backdrop TV memakan waktu sekitar <strong>14 hingga 21 hari kerja</strong> setelah desain 3D disetujui. Untuk proyek full rumah/apartemen berkisar antara 3 hingga 5 minggu.
+                            <div
+                                class="faq-content hidden px-5 py-4 text-sm text-stone-600 leading-relaxed bg-white border-t border-stone-100">
+                                Untuk item satuan seperti Kitchen Set, Wardrobe, atau Backdrop TV memakan waktu sekitar
+                                <strong>14 hingga 21 hari kerja</strong> setelah desain 3D disetujui. Untuk proyek full
+                                rumah/apartemen berkisar antara 3 hingga 5 minggu.
                             </div>
                         </div>
 
                         <!-- FAQ 4 -->
                         <div class="faq-item rounded-2xl border border-stone-200 overflow-hidden">
-                            <button type="button" class="faq-toggle w-full flex justify-between items-center p-5 text-left font-bold text-sm sm:text-base text-brand-charcoal bg-brand-offwhite hover:bg-stone-100 transition-colors">
+                            <button type="button"
+                                class="faq-toggle w-full flex justify-between items-center p-5 text-left font-bold text-sm sm:text-base text-brand-charcoal bg-brand-offwhite hover:bg-stone-100 transition-colors">
                                 <span>Bagaimana sistem pembayaran dan garansinya?</span>
-                                <i class="fa-solid fa-chevron-down text-brand-gold transition-transform duration-300"></i>
+                                <i
+                                    class="fa-solid fa-chevron-down text-brand-gold transition-transform duration-300"></i>
                             </button>
-                            <div class="faq-content hidden px-5 py-4 text-sm text-stone-600 leading-relaxed bg-white border-t border-stone-100">
-                                Pembayaran dilakukan bertahap: DP 50% saat mulai produksi workshop, 40% saat barang siap kirim ke lokasi, dan pelunasan 10% setelah instalasi selesai. Kami memberikan <strong>Garansi Konstruksi & Engsel selama 2 Tahun</strong>.
+                            <div
+                                class="faq-content hidden px-5 py-4 text-sm text-stone-600 leading-relaxed bg-white border-t border-stone-100">
+                                Pembayaran dilakukan bertahap: DP 50% saat mulai produksi workshop, 40% saat barang siap
+                                kirim ke lokasi, dan pelunasan 10% setelah instalasi selesai. Kami memberikan
+                                <strong>Garansi Konstruksi & Engsel selama 2 Tahun</strong>.
                             </div>
                         </div>
                     </div>
@@ -739,39 +891,47 @@
     <section id="kontak" class="py-20 lg:py-24 bg-brand-offwhite border-t border-stone-200">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="bg-brand-charcoal rounded-3xl overflow-hidden shadow-2xl grid grid-cols-1 lg:grid-cols-12">
-                
+
                 <!-- Left Contact Details -->
-                <div class="lg:col-span-5 p-8 sm:p-12 text-white flex flex-col justify-between bg-gradient-to-br from-brand-charcoal to-stone-900">
+                <div
+                    class="lg:col-span-5 p-8 sm:p-12 text-white flex flex-col justify-between bg-gradient-to-br from-brand-charcoal to-stone-900">
                     <div>
-                        <span class="text-brand-gold font-semibold text-xs uppercase tracking-[0.18em]">Hubungi Kami</span>
-                        <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-2 mb-4">Siap Mewujudkan Ruang Impian Anda?</h2>
+                        <span class="text-brand-gold font-semibold text-xs uppercase tracking-[0.18em]">Hubungi
+                            Kami</span>
+                        <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-2 mb-4">Siap Mewujudkan Ruang Impian
+                            Anda?</h2>
                         <p class="text-stone-300 text-sm leading-relaxed mb-8">
-                            Konsultasikan rencana desain interior atau furnitur custom Anda bersama tim desainer TRISNO LIVING. Dapatkan penawaran terbaik hari ini.
+                            Konsultasikan rencana desain interior atau furnitur custom Anda bersama tim desainer TRISNO
+                            LIVING. Dapatkan penawaran terbaik hari ini.
                         </p>
 
                         <div class="space-y-5 text-sm">
                             <div class="flex items-start gap-4">
-                                <div class="w-10 h-10 rounded-xl bg-brand-gold/20 text-brand-gold flex items-center justify-center flex-shrink-0">
+                                <div
+                                    class="w-10 h-10 rounded-xl bg-brand-gold/20 text-brand-gold flex items-center justify-center flex-shrink-0">
                                     <i class="fa-solid fa-location-dot"></i>
                                 </div>
                                 <div>
                                     <p class="font-bold text-white">Workshop & Studio</p>
-                                    <p class="text-stone-400 mt-0.5">Jl. Raya Serpong No. 88, Tangerang Selatan, Banten (Melayani Seluruh Jabodetabek)</p>
+                                    <p class="text-stone-400 mt-0.5">Jl. Raya Serpong No. 88, Tangerang Selatan, Banten
+                                        (Melayani Seluruh Jabodetabek)</p>
                                 </div>
                             </div>
 
                             <div class="flex items-start gap-4">
-                                <div class="w-10 h-10 rounded-xl bg-brand-gold/20 text-brand-gold flex items-center justify-center flex-shrink-0">
+                                <div
+                                    class="w-10 h-10 rounded-xl bg-brand-gold/20 text-brand-gold flex items-center justify-center flex-shrink-0">
                                     <i class="fa-brands fa-whatsapp"></i>
                                 </div>
                                 <div>
                                     <p class="font-bold text-white">WhatsApp Konsultasi</p>
-                                    <p class="text-stone-400 mt-0.5">+62 812-3456-7890 (Fast Response)</p>
+                                    <p class="text-stone-400 mt-0.5">+62 877-8886-3300 (Fast Response)</p>
                                 </div>
                             </div>
 
                             <div class="flex items-start gap-4">
-                                <div class="w-10 h-10 rounded-xl bg-brand-gold/20 text-brand-gold flex items-center justify-center flex-shrink-0">
+                                <div
+                                    class="w-10 h-10 rounded-xl bg-brand-gold/20 text-brand-gold flex items-center justify-center flex-shrink-0">
                                     <i class="fa-solid fa-clock"></i>
                                 </div>
                                 <div>
@@ -783,13 +943,16 @@
                     </div>
 
                     <div class="pt-8 mt-8 border-t border-white/10 flex items-center gap-4">
-                        <a href="#beranda" aria-label="Instagram" class="w-10 h-10 rounded-full bg-white/10 hover:bg-brand-gold text-white flex items-center justify-center transition-colors">
+                        <a href="#beranda" aria-label="Instagram"
+                            class="w-10 h-10 rounded-full bg-white/10 hover:bg-brand-gold text-white flex items-center justify-center transition-colors">
                             <i class="fa-brands fa-instagram"></i>
                         </a>
-                        <a href="#beranda" aria-label="TikTok" class="w-10 h-10 rounded-full bg-white/10 hover:bg-brand-gold text-white flex items-center justify-center transition-colors">
+                        <a href="#beranda" aria-label="TikTok"
+                            class="w-10 h-10 rounded-full bg-white/10 hover:bg-brand-gold text-white flex items-center justify-center transition-colors">
                             <i class="fa-brands fa-tiktok"></i>
                         </a>
-                        <a href="#beranda" aria-label="Facebook" class="w-10 h-10 rounded-full bg-white/10 hover:bg-brand-gold text-white flex items-center justify-center transition-colors">
+                        <a href="#beranda" aria-label="Facebook"
+                            class="w-10 h-10 rounded-full bg-white/10 hover:bg-brand-gold text-white flex items-center justify-center transition-colors">
                             <i class="fa-brands fa-facebook-f"></i>
                         </a>
                     </div>
@@ -797,29 +960,44 @@
 
                 <!-- Right Survey Booking Form -->
                 <div class="lg:col-span-7 bg-white p-8 sm:p-12">
-                    <h3 class="font-serif text-2xl font-bold text-brand-charcoal mb-2">Jadwalkan Survei Lokasi Gratis</h3>
-                    <p class="text-sm text-stone-500 mb-6">Isi data singkat di bawah ini, tim kami akan segera menghubungi Anda via WhatsApp.</p>
+                    <h3 class="font-serif text-2xl font-bold text-brand-charcoal mb-2">Jadwalkan Survei Lokasi Gratis
+                    </h3>
+                    <p class="text-sm text-stone-500 mb-6">Isi data singkat di bawah ini, tim kami akan segera
+                        menghubungi Anda via WhatsApp.</p>
 
                     <form id="consultation-form" class="space-y-4">
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                             <div>
-                                <label class="block text-xs font-bold text-stone-700 uppercase tracking-wider mb-1.5">Nama Lengkap *</label>
-                                <input type="text" id="lead-name" required placeholder="Contoh: Budi Santoso" class="w-full px-4 py-3 rounded-xl border border-stone-300 focus:border-brand-gold focus:ring-2 focus:ring-brand-gold/20 outline-none text-sm">
+                                <label
+                                    class="block text-xs font-bold text-stone-700 uppercase tracking-wider mb-1.5">Nama
+                                    Lengkap *</label>
+                                <input type="text" id="lead-name" required placeholder="Contoh: Budi Santoso"
+                                    class="w-full px-4 py-3 rounded-xl border border-stone-300 focus:border-brand-gold focus:ring-2 focus:ring-brand-gold/20 outline-none text-sm">
                             </div>
                             <div>
-                                <label class="block text-xs font-bold text-stone-700 uppercase tracking-wider mb-1.5">Nomor WhatsApp *</label>
-                                <input type="tel" id="lead-phone" required placeholder="Contoh: 08123456789" class="w-full px-4 py-3 rounded-xl border border-stone-300 focus:border-brand-gold focus:ring-2 focus:ring-brand-gold/20 outline-none text-sm">
+                                <label
+                                    class="block text-xs font-bold text-stone-700 uppercase tracking-wider mb-1.5">Nomor
+                                    WhatsApp *</label>
+                                <input type="tel" id="lead-phone" required placeholder="Contoh: 08123456789"
+                                    class="w-full px-4 py-3 rounded-xl border border-stone-300 focus:border-brand-gold focus:ring-2 focus:ring-brand-gold/20 outline-none text-sm">
                             </div>
                         </div>
 
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                             <div>
-                                <label class="block text-xs font-bold text-stone-700 uppercase tracking-wider mb-1.5">Lokasi Proyek *</label>
-                                <input type="text" id="lead-location" required placeholder="Contoh: BSD City / Jakarta Selatan" class="w-full px-4 py-3 rounded-xl border border-stone-300 focus:border-brand-gold focus:ring-2 focus:ring-brand-gold/20 outline-none text-sm">
+                                <label
+                                    class="block text-xs font-bold text-stone-700 uppercase tracking-wider mb-1.5">Lokasi
+                                    Proyek *</label>
+                                <input type="text" id="lead-location" required
+                                    placeholder="Contoh: BSD City / Jakarta Selatan"
+                                    class="w-full px-4 py-3 rounded-xl border border-stone-300 focus:border-brand-gold focus:ring-2 focus:ring-brand-gold/20 outline-none text-sm">
                             </div>
                             <div>
-                                <label class="block text-xs font-bold text-stone-700 uppercase tracking-wider mb-1.5">Kebutuhan Utama</label>
-                                <select id="lead-service" class="w-full px-4 py-3 rounded-xl border border-stone-300 focus:border-brand-gold focus:ring-2 focus:ring-brand-gold/20 outline-none text-sm bg-white">
+                                <label
+                                    class="block text-xs font-bold text-stone-700 uppercase tracking-wider mb-1.5">Kebutuhan
+                                    Utama</label>
+                                <select id="lead-service"
+                                    class="w-full px-4 py-3 rounded-xl border border-stone-300 focus:border-brand-gold focus:ring-2 focus:ring-brand-gold/20 outline-none text-sm bg-white">
                                     <option value="Kitchen Set Custom">Kitchen Set Custom</option>
                                     <option value="Lemari Pakaian / Wardrobe">Lemari Pakaian / Wardrobe</option>
                                     <option value="Backdrop TV & Ruang Keluarga">Backdrop TV & Ruang Keluarga</option>
@@ -830,11 +1008,16 @@
                         </div>
 
                         <div>
-                            <label class="block text-xs font-bold text-stone-700 uppercase tracking-wider mb-1.5">Catatan / Perkiraan Ukuran (Opsional)</label>
-                            <textarea id="lead-notes" rows="3" placeholder="Ceritakan konsep yang Anda inginkan atau perkiraan ukuran ruangan..." class="w-full px-4 py-3 rounded-xl border border-stone-300 focus:border-brand-gold focus:ring-2 focus:ring-brand-gold/20 outline-none text-sm"></textarea>
+                            <label
+                                class="block text-xs font-bold text-stone-700 uppercase tracking-wider mb-1.5">Catatan /
+                                Perkiraan Ukuran (Opsional)</label>
+                            <textarea id="lead-notes" rows="3"
+                                placeholder="Ceritakan konsep yang Anda inginkan atau perkiraan ukuran ruangan..."
+                                class="w-full px-4 py-3 rounded-xl border border-stone-300 focus:border-brand-gold focus:ring-2 focus:ring-brand-gold/20 outline-none text-sm"></textarea>
                         </div>
 
-                        <button type="submit" class="w-full py-4 px-6 rounded-xl bg-brand-charcoal hover:bg-brand-gold text-white font-bold text-sm transition-all duration-300 shadow-md flex items-center justify-center gap-2">
+                        <button type="submit"
+                            class="w-full py-4 px-6 rounded-xl bg-brand-charcoal hover:bg-brand-gold text-white font-bold text-sm transition-all duration-300 shadow-md flex items-center justify-center gap-2">
                             <span>Kirim Permintaan Konsultasi & Survei</span>
                             <i class="fa-solid fa-paper-plane"></i>
                         </button>
@@ -847,7 +1030,8 @@
 
     <!-- Footer Copyright -->
     <footer class="bg-brand-dark text-stone-400 py-8 border-t border-white/10">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs">
+        <div
+            class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs">
             <div class="flex items-center gap-2.5">
                 <span class="font-bold text-white tracking-widest">TRISNO LIVING</span>
                 <span>— Wujudkan Ruang Impian Anda</span>
@@ -857,9 +1041,12 @@
     </footer>
 
     <!-- ==================== MODAL DETAIL PROYEK PORTOFOLIO ==================== -->
-    <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4 overflow-y-auto">
-        <div class="bg-white rounded-3xl max-w-3xl w-full overflow-hidden shadow-2xl relative my-8 animate-[fadeIn_0.2s_ease-out]">
-            <button id="close-modal-btn" aria-label="Tutup Detail" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-white/90 hover:bg-brand-charcoal hover:text-white text-brand-charcoal flex items-center justify-center shadow-md transition-colors">
+    <div id="project-modal"
+        class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4 overflow-y-auto">
+        <div
+            class="bg-white rounded-3xl max-w-3xl w-full overflow-hidden shadow-2xl relative my-8 animate-[fadeIn_0.2s_ease-out]">
+            <button id="close-modal-btn" aria-label="Tutup Detail"
+                class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-white/90 hover:bg-brand-charcoal hover:text-white text-brand-charcoal flex items-center justify-center shadow-md transition-colors">
                 <i class="fa-solid fa-xmark text-lg"></i>
             </button>
 
@@ -869,9 +1056,12 @@
                 </div>
                 <div class="md:col-span-6 p-7 sm:p-8 flex flex-col justify-between">
                     <div>
-                        <span id="modal-category" class="inline-block px-3 py-1 rounded-full bg-brand-goldLight text-brand-gold text-xs font-bold uppercase tracking-wider mb-2">Kategori</span>
-                        <h3 id="modal-title" class="font-serif text-2xl font-bold text-brand-charcoal mb-2">Judul Proyek</h3>
-                        <p id="modal-location" class="text-xs font-semibold text-stone-500 flex items-center gap-1.5 mb-4">
+                        <span id="modal-category"
+                            class="inline-block px-3 py-1 rounded-full bg-brand-goldLight text-brand-gold text-xs font-bold uppercase tracking-wider mb-2">Kategori</span>
+                        <h3 id="modal-title" class="font-serif text-2xl font-bold text-brand-charcoal mb-2">Judul Proyek
+                        </h3>
+                        <p id="modal-location"
+                            class="text-xs font-semibold text-stone-500 flex items-center gap-1.5 mb-4">
                             <i class="fa-solid fa-location-dot text-brand-gold"></i> <span>Lokasi</span>
                         </p>
                         <p id="modal-desc" class="text-sm text-stone-600 leading-relaxed mb-5">Deskripsi proyek...</p>
@@ -879,11 +1069,13 @@
                         <div class="space-y-2.5 bg-brand-offwhite p-4 rounded-2xl border border-stone-200/80 text-xs">
                             <div class="flex justify-between">
                                 <span class="text-stone-500">Material Utama:</span>
-                                <span id="modal-material" class="font-bold text-brand-charcoal text-right">Multipleks 18mm</span>
+                                <span id="modal-material" class="font-bold text-brand-charcoal text-right">Multipleks
+                                    18mm</span>
                             </div>
                             <div class="flex justify-between">
                                 <span class="text-stone-500">Finishing:</span>
-                                <span id="modal-finishing" class="font-bold text-brand-charcoal text-right">HPL Taco</span>
+                                <span id="modal-finishing" class="font-bold text-brand-charcoal text-right">HPL
+                                    Taco</span>
                             </div>
                             <div class="flex justify-between">
                                 <span class="text-stone-500">Dimensi / Skala:</span>
@@ -891,13 +1083,15 @@
                             </div>
                             <div class="flex justify-between">
                                 <span class="text-stone-500">Durasi Pengerjaan:</span>
-                                <span id="modal-duration" class="font-bold text-brand-charcoal text-right">18 Hari Kerja</span>
+                                <span id="modal-duration" class="font-bold text-brand-charcoal text-right">18 Hari
+                                    Kerja</span>
                             </div>
                         </div>
                     </div>
 
                     <div class="mt-6 pt-4 border-t border-stone-100">
-                        <button id="modal-order-btn" type="button" class="w-full py-3.5 px-5 rounded-xl bg-brand-charcoal hover:bg-brand-gold text-white font-bold text-sm flex items-center justify-center gap-2 transition-colors">
+                        <button id="modal-order-btn" type="button"
+                            class="w-full py-3.5 px-5 rounded-xl bg-brand-charcoal hover:bg-brand-gold text-white font-bold text-sm flex items-center justify-center gap-2 transition-colors">
                             <i class="fa-brands fa-whatsapp text-base"></i>
                             <span>Pesan Model Serupa</span>
                         </button>
@@ -908,7 +1102,8 @@
     </div>
 
     <!-- ==================== CUSTOM NOTIFICATION TOAST ==================== -->
-    <div id="toast-box" class="fixed bottom-5 right-5 z-50 hidden max-w-sm bg-brand-charcoal text-white px-5 py-4 rounded-2xl shadow-2xl border border-brand-gold/40 flex items-center gap-3.5">
+    <div id="toast-box"
+        class="fixed bottom-5 right-5 z-50 hidden max-w-sm bg-brand-charcoal text-white px-5 py-4 rounded-2xl shadow-2xl border border-brand-gold/40 flex items-center gap-3.5">
         <div class="w-9 h-9 rounded-full bg-brand-gold text-white flex items-center justify-center flex-shrink-0">
             <i class="fa-solid fa-check"></i>
         </div>
@@ -941,7 +1136,7 @@
                 category: "wardrobe",
                 categoryLabel: "Wardrobe & Kamar",
                 location: "Bintaro Jaya Sektor 9",
-                image: "https://images.unsplash.com/photo-1558997519-83ea9252edf8?auto=format&fit=crop&w=800&q=80",
+                image: "asset/proyek/kamar-tidur-tv-backdoor.jpeg",
                 material: "Blockboard 18mm & Kaca Tempered Bronze",
                 finishing: "HPL Walnut Gelap + Frame Aluminium Hitam",
                 size: "Lebar 3.2 m x Tinggi 2.9 m",
@@ -954,7 +1149,7 @@
                 category: "living",
                 categoryLabel: "Ruang Keluarga",
                 location: "Alam Sutera, Tangerang",
-                image: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80",
+                image: "asset/proyek/ruang-tamu.jpeg",
                 material: "Multipleks 18mm & WPC Fluted Wall Panel",
                 finishing: "HPL Motif Marmer Carrara & Natural Teak",
                 size: "Lebar 3.6 m x Tinggi 2.8 m",
@@ -967,7 +1162,7 @@
                 category: "full",
                 categoryLabel: "Full Interior",
                 location: "Apartemen Kemang Village, Jakarta Selatan",
-                image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80",
+                image: "asset/proyek/ruang-tamu.jpeg",
                 material: "Full Multipleks 18mm Grade A",
                 finishing: "Kombinasi HPL Woodgrain & Duco Satin",
                 size: "Luas Unit 68 m² (Kitchen, Living, 2 Kamar)",
@@ -1008,8 +1203,8 @@
 
         function renderPortfolio(filter = 'all') {
             portfolioGrid.innerHTML = '';
-            const filtered = filter === 'all' 
-                ? portfolioData 
+            const filtered = filter === 'all'
+                ? portfolioData
                 : portfolioData.filter(item => item.category === filter);
 
             filtered.forEach(project => {
@@ -1052,7 +1247,7 @@
                 });
                 btn.classList.add('active', 'bg-brand-charcoal', 'text-white');
                 btn.classList.remove('bg-brand-offwhite', 'text-stone-700', 'border', 'border-stone-200');
-                
+
                 renderPortfolio(btn.dataset.filter);
             });
         });
@@ -1184,7 +1379,7 @@
             calcState.dimension = cat.defaultVal;
 
             document.getElementById('calc-min-label').textContent = `${cat.min} ${cat.shortUnit}`;
-            document.getElementById('calc-mid-label').textContent = `${Math.round((cat.min + cat.max)/2)} ${cat.shortUnit}`;
+            document.getElementById('calc-mid-label').textContent = `${Math.round((cat.min + cat.max) / 2)} ${cat.shortUnit}`;
             document.getElementById('calc-max-label').textContent = `${cat.max} ${cat.shortUnit}`;
         }
 
@@ -1270,7 +1465,7 @@
         });
 
         // 7. CONSULTATION FORM & WHATSAPP INTEGRATION
-        const WHATSAPP_NUMBER = '6281234567890'; // Ganti dengan nomor WhatsApp resmi TRISNO LIVING
+        const WHATSAPP_NUMBER = '6287788863300'; // Ganti dengan nomor WhatsApp resmi TRISNO LIVING
 
         function showToast(title, msg) {
             const toast = document.getElementById('toast-box');
@@ -1299,7 +1494,7 @@
             const notes = document.getElementById('lead-notes').value.trim() || '-';
 
             const message = `Halo TRISNO LIVING, saya ingin menjadwalkan *Konsultasi & Survei Lokasi Gratis*:\n\n• *Nama:* ${name}\n• *No. WA:* ${phone}\n• *Lokasi:* ${location}\n• *Kebutuhan:* ${service}\n• *Catatan:* ${notes}\n\nMohon info jadwal tim survei yang tersedia. Terima kasih.`;
-            
+
             openWhatsApp(message);
             e.target.reset();
         });
@@ -1312,4 +1507,5 @@
         });
     </script>
 </body>
+
 </html>
